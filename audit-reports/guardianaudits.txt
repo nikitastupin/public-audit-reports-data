@@ -133,6 +133,9 @@ https://raw.githubusercontent.com/GuardianAudits/Audits/main/GMX/2026-05-25_GMX_
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/GMX/2026-07-29_GMX_V2.3_Pre-Review.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/GMX/2026-09-28_GMX_Incentives_Contracts.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/GMX/2026-10-01_GMX_Donation_Contracts.pdf
+https://raw.githubusercontent.com/GuardianAudits/Audits/main/GMX/2026-11-26_GMX_Morpho_Liquidation_Module.pdf
+https://raw.githubusercontent.com/GuardianAudits/Audits/main/GMX/2026-11-26_GMX_RewardRouterV3_%26_RewardRouterUtils.pdf
+https://raw.githubusercontent.com/GuardianAudits/Audits/main/GMX/2026-11-26_GMX_V2.2.1_Review.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/GammaStrategies/2024-09-23_Gamma_GMX_Vault.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/GammaStrategies/2025-04-14_Gamma_UniswapV4_LimitOrders.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/GammaStrategies/2025-07-14_Gamma_Position_Managers.pdf
@@ -192,6 +195,7 @@ https://raw.githubusercontent.com/GuardianAudits/Audits/main/Magna/2025-12-30_Ma
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Magna/2026-04-22_Magna_Staking_PR.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Magna/Magna_Magna_Staking_report.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/MagnifyCash/2024-03-14_MagnifyCash.pdf
+https://raw.githubusercontent.com/GuardianAudits/Audits/main/Manifest/2026-11-26_Manifest_Hook.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Manifest/Manifest_Protocol_Review_report.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Mysten%20Labs/2025-12-29_MystenLabs_suiUSDe_Review.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/NFTR/NFTR_Audit.pdf
@@ -222,6 +226,7 @@ https://raw.githubusercontent.com/GuardianAudits/Audits/main/PariFi/2024-01-24_P
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Paxos%20Labs/2026-07-02_PaxosLabs_Nucleus_Boring_Vault_Review.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Peapods/2024-11-11_Peapods.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Perp%20City/2026-08-07_PerpCity_Protocol_Review.pdf
+https://raw.githubusercontent.com/GuardianAudits/Audits/main/Perp%20City/2026-11-27_Perp_City_PerpCity_Contracts_Updates.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/PleasR/2024-6-11_Pleasr_Album.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Poolshark/Poolshark_Cover_Audit.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Poolshark/Poolshark_Limit_Audit.pdf
@@ -235,6 +240,7 @@ https://raw.githubusercontent.com/GuardianAudits/Audits/main/Smardex/12-18-2024_
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Stampt/2026-04-01_Stampt_Escrow_Review.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Story%20Protocol/2025-12-02_StoryProtocol_Hook_Review.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Strata/Strata_Tranches_report.pdf
+https://raw.githubusercontent.com/GuardianAudits/Audits/main/Strike/2026-11-23_Strike_Review.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Synthetix/2024-04-18_Synthetix_BFP_Market.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Synthetix/2024-10-28_Synthetix_Perps_V3.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/Synthetix/2024-12-19_Synthetix_TLX_Review.pdf
@@ -287,6 +293,7 @@ https://raw.githubusercontent.com/GuardianAudits/Audits/main/USDT0/2026-05-27_US
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/USDT0/2026-08-10_USDT0_Stellar_Deployment_Review.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/USDT0/2026-08-11_USDT0_Stellar_Contracts.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/USDT0/2026-08-31_USDT0_USAT_Reconfiguration.pdf
+https://raw.githubusercontent.com/GuardianAudits/Audits/main/USDT0/2026-11-26_USDT0_Canary_Sponsored_DVN_Migration.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/USDT0/USDT0_OFT.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/USDT0/USDT0_XAUT0_SOL_Deployment_and_Peer_Verification_report.pdf
 https://raw.githubusercontent.com/GuardianAudits/Audits/main/USDT0/USDT_Arbitrum_Upgrade.pdf
