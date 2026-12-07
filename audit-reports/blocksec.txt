@@ -24,6 +24,7 @@ https://raw.githubusercontent.com/blocksecteam/audit-reports/main/mixed/blocksec
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/mixed/blocksec_side_v1.0-signed.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/Blocksec_bgw-swap-aggregator-solana_v1.0-signed.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec-octopus-vesting-v1.0_signed.pdf
+https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec_bitget_wallet_bgw_swap_aggregator_solana_signed_20261202.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec_bitget_wallet_eth_rust_sdk_signed_20260401.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec_bitgetwallet_bgw_swap_aggregator_solana_signed_20260518.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec_bitway_frost_v1.0-signed.pdf
@@ -147,6 +148,7 @@ https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/block
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_earnmos_v1.0_signed.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_eigenpie_1.0-signed.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_extrafinance_v1.0-signed.pdf
+https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_faroo_xyz_tbpros_contracts_signed_20261202.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_ferro_v1.0_signed.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_filda_dao_v1.0_signed.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_firnprotocol_v1.0-signed.pdf
@@ -243,6 +245,7 @@ https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/block
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_spherium_bridgev2_v1.0-signed.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_staketogether_v1.1-signed.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_stnd_v1.7_signed.pdf
+https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_supro_finance_rwa_vault_signed_20261204.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_tentou_mimboku_v1.0-signed.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_upheaval_v1.0-signed.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_wencore_v1.0-signed.pdf

@@ -7,6 +7,7 @@ https://raw.githubusercontent.com/mixbytes/audits_public/master/1inch/Fee%20Coll
 https://raw.githubusercontent.com/mixbytes/audits_public/master/1inch/Fixed%20Rate%20Swap/1inch%20Fixed%20Rate%20Swap%20Security%20Audit%20Report.pdf
 https://raw.githubusercontent.com/mixbytes/audits_public/master/1inch/FixedFeeSwap/1Inch%20FixedFeeSwap%20Security%20Audit%20Report.pdf
 https://raw.githubusercontent.com/mixbytes/audits_public/master/1inch/Limit%20Order%20Protocol/1Inch%20Limit%20Order%20Protocol%20Security%20Audit%20Report.pdf
+https://raw.githubusercontent.com/mixbytes/audits_public/master/1inch/SwapVM%20&%20Aqua%20TypeScript%20SDK/1inch%20SwapVM%20&%20Aqua%20TypeScript%20SDK%20Security%20Audit%20Report.pdf
 https://raw.githubusercontent.com/mixbytes/audits_public/master/1inch/token/report.pdf
 https://raw.githubusercontent.com/mixbytes/audits_public/master/AAVE/Aave%20v%203.1.0/Aave%20v.3.1.0%20Security%20Audit%20Report.pdf
 https://raw.githubusercontent.com/mixbytes/audits_public/master/AAVE/Aave%20v3.6/Aave%20v3.6%20Security%20Audit%20Report.pdf
