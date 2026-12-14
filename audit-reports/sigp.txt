@@ -57,6 +57,7 @@ https://raw.githubusercontent.com/sigp/public-audits/master/reports/eth-docker/r
 https://raw.githubusercontent.com/sigp/public-audits/master/reports/ethereum-foundation/c-kzg/review.pdf
 https://raw.githubusercontent.com/sigp/public-audits/master/reports/ethereum-foundation/ef-kzg/review.pdf
 https://raw.githubusercontent.com/sigp/public-audits/master/reports/ethereum-foundation/pectra/review.pdf
+https://raw.githubusercontent.com/sigp/public-audits/master/reports/ethstaker/Sigma_Prime_EthStaker_Staker_Console_v2_Security_Assessment_Report_v2_0.pdf
 https://raw.githubusercontent.com/sigp/public-audits/master/reports/fantom/fantom-multisig-wallet/review.pdf
 https://raw.githubusercontent.com/sigp/public-audits/master/reports/fantom/fantom-token-sale/review.pdf
 https://raw.githubusercontent.com/sigp/public-audits/master/reports/filecoin/filecoin-drand-2/review.pdf

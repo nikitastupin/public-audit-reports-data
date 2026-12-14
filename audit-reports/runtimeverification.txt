@@ -92,6 +92,7 @@ https://raw.githubusercontent.com/runtimeverification/publications/main/reports/
 https://raw.githubusercontent.com/runtimeverification/publications/main/reports/smart-contracts/Uniswap-V1.pdf
 https://raw.githubusercontent.com/runtimeverification/publications/main/reports/smart-contracts/WorldMobileGroup.pdf
 https://raw.githubusercontent.com/runtimeverification/publications/main/reports/smart-contracts/XET-script.pdf
+https://raw.githubusercontent.com/runtimeverification/publications/main/reports/smart-contracts/XOXNO-report.pdf
 https://raw.githubusercontent.com/runtimeverification/publications/main/reports/smart-contracts/Zivoe_Core_Contracts.pdf
 https://raw.githubusercontent.com/runtimeverification/publications/main/reports/smart-contracts/Zivoe_Locker_Contracts.pdf
 https://raw.githubusercontent.com/runtimeverification/publications/main/reports/smart-contracts/Zivoe_Vault_FV_audit_report.pdf

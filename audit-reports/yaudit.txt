@@ -152,3 +152,4 @@ https://raw.githubusercontent.com/yAudit/reports/main/public/pdf/2026-09-Tenka-S
 https://raw.githubusercontent.com/yAudit/reports/main/public/pdf/2026-09-blueberry-curvance-lender.pdf
 https://raw.githubusercontent.com/yAudit/reports/main/public/pdf/2026-10-LYNX-LP-Range-Manager-report.pdf
 https://raw.githubusercontent.com/yAudit/reports/main/public/pdf/2026-10-UFG-Factory-and-Treasuries-report.pdf
+https://raw.githubusercontent.com/yAudit/reports/main/public/pdf/2026-12-Sickle-AutoDeposit-report.pdf

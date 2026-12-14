@@ -50,6 +50,7 @@ https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec_
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec_morph_morph_reth_signed_20260623.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec_nearx_v2.0_signed.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec_nearx_v3.0_signed.pdf
+https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec_noir_wallet_token_wrap_signed_20261210.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec_noirwallet_zcash_wallet_wasm_signed_20260609.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec_oct-convertor_v1.0_signed.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/rust/blocksec_oct_anchor_v1.0_signed.pdf
@@ -122,6 +123,7 @@ https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/block
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_bitgetwallet_bgw7702_signed_20261030.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_bitgetwallet_bgw_swap_aggregator_evm_signed_20260518.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_bitgetwallet_bgw_swap_aggregator_evm_signed_20261126.pdf
+https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_bitgetwallet_bgw_swap_aggregator_evm_signed_20261211.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_bitgetwallet_deficard_contracts_signed_20260603.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_bitgetwallet_reward_distribute_platform_signed_20260720.pdf
 https://raw.githubusercontent.com/blocksecteam/audit-reports/main/solidity/blocksec_bitgetwallet_solver_signed_20260810.pdf
